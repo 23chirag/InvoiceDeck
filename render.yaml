@@ -2,7 +2,6 @@ databases:
   - name: ledgerfx-db
     plan: free
     databaseName: invoice_processor
-    user: postgres
 
 services:
   - type: web
